@@ -1,0 +1,17 @@
+# Dépendances (très lourd, ne jamais push)
+node_modules/
+vendor/
+
+# Variables d'environnement (SÉCURITÉ : contient vos clés d'API)
+.env
+.env.local
+
+# Fichiers système et IDE
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Dossiers de build (si vous utilisez React, Vue ou autre)
+dist/
+build/
