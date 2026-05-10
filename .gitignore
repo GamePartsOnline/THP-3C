@@ -2,9 +2,37 @@
 node_modules/
 vendor/
 
-# Variables d'environnement (SÉCURITÉ : contient vos clés d'API)
-.env
-.env.local
+# Variables d'environnement (SÉCURITÉ : secrets et clés — ne pas pousser sur Git)
+# Tous les fichiers .env* sont ignorés, sauf les modèles versionnés ci-dessous.
+.env*
+!.env.example
+!.env.sample
+.envrc
+
+# Certificats et clés privées (ne jamais versionner)
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ecdsa
+*.key
+!*.key.pub
+
+# Fichiers « credentials » courants (cloud / outils) — adapter si besoin légitime
+*credentials*.json
+*-credentials.json
+service-account*.json
+.terraform.tfstate
+.terraform/
+
+# Archives redondantes du vault (le dossier THP-3C/ suffit ; évite doublon et gros blobs)
+THP-3C.zip
+
+# Obsidian : état de fenêtre local (chemins machine, conflits en équipe)
+# Décommenter si tout le monde synchronise le vault via Git :
+# THP-3C/.obsidian/workspace.json
+# THP-3C/.obsidian/workspace-mobile.json
 
 # Fichiers système et IDE
 .DS_Store

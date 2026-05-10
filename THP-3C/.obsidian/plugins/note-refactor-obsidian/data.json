@@ -1,0 +1,13 @@
+{
+  "includeFirstLineAsNoteHeading": false,
+  "excludeFirstLineInNote": false,
+  "openNewNote": true,
+  "headingFormat": "#",
+  "newFileLocation": 0,
+  "customFolder": "",
+  "fileNamePrefix": " [[{{new_note_title}}]]",
+  "transcludeByDefault": false,
+  "noteLinkTemplate": " MOC: [[à remplir]]\n Source: [[{{title}}]]\n Auteur: [[à remplir]]\n Date: {{date}}",
+  "refactoredNoteTemplate": " {{new_note_content}}",
+  "normalizeHeaderLevels": false
+}

@@ -1,0 +1,281 @@
+{
+  "main": {
+    "id": "92d4bf1f52678a00",
+    "type": "split",
+    "children": [
+      {
+        "id": "7fc3df53097b3507",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d3750c6a0f74e84",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Site GPOSARL.com/Site de GPO SARL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Site de GPO SARL"
+            }
+          },
+          {
+            "id": "b4a0be003f3a700d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Réseau social autour du DIY/Réseau social.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Réseau social"
+            }
+          },
+          {
+            "id": "84c67597552682fa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bienvenue.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bienvenue"
+            }
+          },
+          {
+            "id": "a1fba112c9040829",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bienvenue.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bienvenue"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "32698da71343222c",
+    "type": "split",
+    "children": [
+      {
+        "id": "e0384e08971fe4f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "986ce767dd35d5ba",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "2be186a66f521281",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "41bd1c4adcaee187",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5b941bfd15b1bfc1",
+    "type": "split",
+    "children": [
+      {
+        "id": "e8c98974a1a5cf96",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5573580006e6e97",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "be2c45f09d69c3b0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "callistoarts.com/S01_03_Architecture_Technique.md",
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "test",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétrolien pour S01_03_Architecture_Technique"
+            }
+          },
+          {
+            "id": "a7cc3b746f055728",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "callistoarts.com/S01_03_Architecture_Technique.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants de S01_03_Architecture_Technique"
+            }
+          },
+          {
+            "id": "6896743c7120c7f6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "1ed7ca640c0a46d2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "3a50ad6af9593264",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "callistoarts.com/S01_03_Architecture_Technique.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan de S01_03_Architecture_Technique"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false,
+      "obsidian-importer:Open Importer": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-kanban:Create new board": false,
+      "card-board:CardBoard": false
+    }
+  },
+  "active": "a1fba112c9040829",
+  "lastOpenFiles": [
+    "FilCommunaute/README.md",
+    "callistoarts.com/Callisto.md",
+    "pattern_maker/Pattern Maker.md",
+    "portfolio_chloe/Chloé Delagneau.md",
+    "portfolio_clementine/Clémentine Gautreau.md",
+    "portfolio_clementine/Portfolio Clémentine.md",
+    "gestion_evenements/Site de gestion d'events.md",
+    "FilCommunaute/Réseau social.md",
+    "FilCommunaute/Réseau social autour du DIY.md",
+    "FilCommunaute/Marketplace.md",
+    "FilCommunaute/Event IRL.md",
+    "FilCommunaute/Centre de ressources.md",
+    "FilCommunaute/Centre d'apprentissage.md",
+    "Callisto_photographie/Photographie.md",
+    "Graph2print.com/Graph2print.md",
+    "gposarl.com/Site de GPO SARL.md",
+    "gposarl.com/Flippers.md",
+    "callistoarts.com/S01_Vision_Strategie.md",
+    "callistoarts.com/S01_Refonte de CallistoArts.com.md",
+    "callistoarts.com/S01_Portfolio Callisto.md",
+    "callistoarts.com/S01_05_Roadmap.md",
+    "callistoarts.com/S01_04_Design_UX.md",
+    "callistoarts.com/S01_03_Architecture_Technique.md",
+    "callistoarts.com/S01_02_Specifications_Fonctionnelles.md",
+    "callistoarts.com/Pitch.md",
+    "callistoarts.com/CV.md",
+    "gestion_evenements",
+    "pattern_maker",
+    "FilCommunaute",
+    "portfolio_chloe",
+    "portfolio_clementine",
+    "Callisto_photographie",
+    "Graph2print.com",
+    "gposarl.com",
+    "callistoarts.com",
+    "Pasted image 20260508002127.png"
+  ]
+}
