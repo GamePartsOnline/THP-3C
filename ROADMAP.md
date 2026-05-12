@@ -1,6 +1,6 @@
 # Roadmap THP-3C
 
-Document de pilotage aligné sur le coffre [`THP-3C/`](THP-3C/) et la méthode décrite dans [`THP-3C/THP-3C.md`](THP-3C/THP-3C.md). Il complète le [`README.md`](README.md).
+Document de pilotage aligné sur le coffre [`THP-3C/`](THP-3C/) et la méthode décrite dans [`THP-3C/THP-3C.md`](0.2%20THP-3C.md). Il complète le [`README.md`](README.md).
 
 **Dernière refonte du fichier :** 2026-05-11 — priorités réordonnées autour de `callistophotographie.com`, `graph2print.com`, `callistoarts.com`, `gposarl.com`, `RéseauDIY`, `Gestion d'events`, `Portfolio Chloé` et `Portfolio Clémentine`.
 
@@ -12,8 +12,8 @@ L’équipe (Chloé, Callisto, Clémentine) travaille en **Scrum** : chacune peu
 
 **Définition minimaliste de « prêt à développer » pour un projet**
 
-- Backlog priorisé ([MoSCoW](THP-3C/Moscow.md)) et [user stories](THP-3C/user%20stories.md) avec critères d’acceptation.
-- Board ou outil de suivi ([SCRUM](THP-3C/SCRUM.md), [Sprint](THP-3C/Sprint.md)).
+- Backlog priorisé ([MoSCoW](Moscow.md)) et [user stories](user%20stories.md) avec critères d’acceptation.
+- Board ou outil de suivi ([SCRUM](SCRUM.md), [Sprint](Sprint.md)).
 - Cadrage visuel/technique : références, charte ou ton graphique, choix de framework, maquette ou wireframes.
 
 ---
@@ -24,11 +24,11 @@ Ordre **acté** des sites à produire en priorité.
 
 | # | Projet | Maturité dans le vault | Prochaine action collective |
 |---|--------|-------------------------|-----------------------------|
-| 0 | **callistophotographie.com** | Faible — [Photographie.md](THP-3C/Callisto_photographie/Photographie.md), thématiques déjà listées | Structurer un portfolio photo simple : galeries, présentation, contact |
-| 1 | **Graph2print** | Moyenne — [Graph2print.md](THP-3C/Graph2print.com/Graph2print.md), à réaligner sur du contenu print dédié | Transformer le site en backlog actif et cadrer le premier incrément |
-| 2 | **callistoarts.com** | Élevée — specs, archi, design, [roadmap S01](THP-3C/callistoarts.com/S01_05_Roadmap.md) | Reprioriser le MVP existant après `graph2print.com` et le transformer en backlog utilisable |
+| 0 | **callistophotographie.com** | Faible — [Photographie.md](Photographie.md), thématiques déjà listées | Structurer un portfolio photo simple : galeries, présentation, contact |
+| 1 | **Graph2print** | Moyenne — [Graph2print.md](THP-3C/1.1%20Projets%20Callisto/Graph2print.com/Graph2print.md), à réaligner sur du contenu print dédié | Transformer le site en backlog actif et cadrer le premier incrément |
+| 2 | **callistoarts.com** | Élevée — specs, archi, design, [roadmap S01](S01_05_Roadmap.md) | Reprioriser le MVP existant après `graph2print.com` et le transformer en backlog utilisable |
 | 3 | **Site GPO SARL** | Faible | Atelier métier : audit site actuel + backlog refonte |
-| 4 | **RéseauDIY** | Pistes — [fonctionnalités listées](THP-3C/FilCommunaute/Réseau%20social%20autour%20du%20DIY.md) | Choisir un seul MVP puis cadrer l'architecture minimale |
+| 4 | **RéseauDIY** | Pistes — [fonctionnalités listées](Réseau%20social%20autour%20du%20DIY.md) | Choisir un seul MVP puis cadrer l'architecture minimale |
 | 5 | **Gestion d'events** | Faible | Définir un MVP sans 3D, puis cadrer le modèle de réservation ou d'exposants |
 | 6 | **Portfolio Chloé** | Faible | Attendre la fiche complète, puis cadrer vision, ton et structure du portfolio |
 | 7 | **Portfolio Clémentine** | Faible à moyenne | Compléter vision, audience et ton, puis transformer en site portfolio simple |
@@ -40,7 +40,7 @@ Ordre **acté** des sites à produire en priorité.
 ### Immédiat — avant ou pendant le premier sprint du projet pilote
 
 - [ ] **Réunion de choix du projet #1** : date fixée, décision et PO par projet notée dans le vault.
-- [ ] **Backlog + MoSCoW** de `callistophotographie.com` ([Product Backlog](THP-3C/Product%20Backlog.md)).
+- [ ] **Backlog + MoSCoW** de `callistophotographie.com` ([Product Backlog](Product%20Backlog.md)).
 - [ ] **Sprint 1** : durée fixe (~2 semaines), objectif unique, daily courte.
 - [ ] **Kit design minimal** du projet prioritaire (références, maquette ou équivalent).
 - [ ] **Socle documentaire commun** : maintenir `documentations/README.md`, `documentations/process/DECISIONS.md`, `documentations/process/SUIVI_ACTIONS.md` et `documentations/templates/TEMPLATE_PROJET.md`.
@@ -48,7 +48,7 @@ Ordre **acté** des sites à produire en priorité.
 
 ### Ensuite — une fois le premier site en mouvement
 
-- [ ] Livrables de **présentation** : backlog visible, stories qualifiées, board à jour (cf. objectifs dans [`THP-3C.md`](THP-3C/THP-3C.md)).
+- [ ] Livrables de **présentation** : backlog visible, stories qualifiées, board à jour (cf. objectifs dans [`THP-3C.md`](0.2%20THP-3C.md)).
 - [ ] Enchaîner sur `graph2print.com`, puis `callistoarts.com`, puis `gposarl.com`, puis `RéseauDIY`, puis `Gestion d'events`, puis `Portfolio Chloé`, puis `Portfolio Clémentine` si la capacité le permet.
 
 ### Plus tard — hors priorité immédiate
@@ -62,7 +62,7 @@ Ordre **acté** des sites à produire en priorité.
 
 ### 4.1 callistophotographie.com — `THP-3C/Callisto_photographie/`
 
-Source : [`Photographie.md`](THP-3C/Callisto_photographie/Photographie.md).
+Source : [`Photographie.md`](Photographie.md).
 
 | Phase | Contenu |
 |-------|---------|
@@ -76,7 +76,7 @@ Source : [`Photographie.md`](THP-3C/Callisto_photographie/Photographie.md).
 
 ### 4.2 Graph2print — `THP-3C/Graph2print.com/`
 
-Source : [`Graph2print.md`](THP-3C/Graph2print.com/Graph2print.md).
+Source : [`Graph2print.md`](THP-3C/1.1%20Projets%20Callisto/Graph2print.com/Graph2print.md).
 
 - Vision + specs + UX spécifiques print.
 - Backlog : offres, preuves, contact, processus de demande ou de commande si pertinent.
@@ -86,7 +86,7 @@ Source : [`Graph2print.md`](THP-3C/Graph2print.com/Graph2print.md).
 
 ### 4.3 callistoarts.com — `THP-3C/callistoarts.com/`
 
-Sources : [`S01_05_Roadmap.md`](THP-3C/callistoarts.com/S01_05_Roadmap.md), [`S01_02_Specifications_Fonctionnelles.md`](THP-3C/callistoarts.com/S01_02_Specifications_Fonctionnelles.md).
+Sources : [`S01_05_Roadmap.md`](S01_05_Roadmap.md), [`S01_02_Specifications_Fonctionnelles.md`](S01_02_Specifications_Fonctionnelles.md).
 
 - Reprendre la documentation déjà mûre du projet.
 - Réordonner les livrables pour qu'ils s'insèrent après `graph2print.com`.
@@ -103,7 +103,7 @@ Sources : [`S01_05_Roadmap.md`](THP-3C/callistoarts.com/S01_05_Roadmap.md), [`S0
 
 ### 4.5 RéseauDIY (`FilCommunaute/`)
 
-Blocs possibles : réseau, ressources, apprentissage, marketplace, événements IRL — **ne pas tout lancer**. Choisir **un** périmètre MVP puis backlog et architecture. Voir aussi [`FilCommunaute/README.md`](THP-3C/FilCommunaute/README.md).
+Blocs possibles : réseau, ressources, apprentissage, marketplace, événements IRL — **ne pas tout lancer**. Choisir **un** périmètre MVP puis backlog et architecture. Voir aussi [`FilCommunaute/README.md`](THP-3C/1.3%20Projets%20Clémentine/FilCommunaute/README.md).
 
 ---
 
@@ -146,4 +146,4 @@ Après chaque **sprint review** ou **arbitrage produit** : mettre à jour le tab
 
 Convention de suivi du dépôt : lors de toute mise à jour structurante, vérifier aussi `CHANGELOG.md`, `test.md` et le dossier `documentations/` afin de garder la documentation produit et les traces de vérification synchronisées.
 
-*Références méthode : [`SCRUM.md`](THP-3C/SCRUM.md), [`Moscow.md`](THP-3C/Moscow.md), [`Bienvenue.md`](THP-3C/Bienvenue.md).*
+*Références méthode : [`SCRUM.md`](SCRUM.md), [`Moscow.md`](Moscow.md), [`Bienvenue.md`](0.1%20Bienvenue.md).*

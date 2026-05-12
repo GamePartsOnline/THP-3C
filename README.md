@@ -2,7 +2,7 @@
 
 Dépôt du **coffre partagé THP-3C** (notes Obsidian, pilotage agile). La description complète du vault, de l'équipe et des projets se trouve ici :
 
-**[`THP-3C/README.md`](THP-3C/README.md)**
+**[`THP-3C/README.md`](0.0%20README.md)**
 
 ## Documentation à la racine
 
