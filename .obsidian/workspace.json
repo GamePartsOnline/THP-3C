@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "771a342fa0ce3612",
+    "type": "split",
+    "children": [
+      {
+        "id": "16b256385785d26f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1cf9541659182a12",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "THP-3C/1.2 Projets Chloé/pattern_maker/1.1 Impact map - Patternmaker.canvas",
+                "viewState": {
+                  "x": 1354.3100976763274,
+                  "y": 264.8264602539738,
+                  "zoom": -1.491674201165603
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "1.1 Impact map - Patternmaker"
+            }
+          },
+          {
+            "id": "4ba8aed0138205c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "THP-3C/1.0 Gestion de projet - travail équipe/1.1 Imbrication projets.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.1 Imbrication projets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "93baa67028761277",
+    "type": "split",
+    "children": [
+      {
+        "id": "3ab3fe4dbf0838cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "65d3b51c89412d4d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "3c93996a8f4b6402",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "6ff98a961e7c3b4e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2d4251c7d187170c",
+    "type": "split",
+    "children": [
+      {
+        "id": "80be639bdf925d11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e862e29f1278fad7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "THP-3C/1.2 Projets Chloé/pattern_maker/1.1 Impact map - Patternmaker.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétrolien pour 1.1 Impact map - Patternmaker"
+            }
+          },
+          {
+            "id": "c151337173dcbab6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "THP-3C/1.2 Projets Chloé/pattern_maker/1.1 Impact map - Patternmaker.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants de 1.1 Impact map - Patternmaker"
+            }
+          },
+          {
+            "id": "e0cc5933b56e2204",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "3b0f4d04c83c75e3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "7471c124afbdf789",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "THP-3C/1.2 Projets Chloé/pattern_maker/1.1 Impact map - Patternmaker.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan de 1.1 Impact map - Patternmaker"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "1cf9541659182a12",
+  "lastOpenFiles": [
+    "THP-3C/1.0 Gestion de projet - travail équipe/1.1 Imbrication projets.md",
+    "THP-3C/1.2 Projets Chloé/pattern_maker/1.1 Impact map - Patternmaker.canvas",
+    "THP-3C/1.2 Projets Chloé/pattern_maker/1.3 Roadmap MoSCoW - Patternmaker.md",
+    "THP-3C/1.2 Projets Chloé/pattern_maker/1.2 Backlog - Patternmaker.md",
+    "THP-3C/1.2 Projets Chloé/pattern_maker/Pattern Maker.md",
+    "THP-3C/1.1 Projets Callisto/Graph2print.com/1.1 Impact map - graph2print.canvas",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/1.1 Impact map - callistoarts.canvas",
+    "Impact map - Patternmaker.canvas",
+    "THP-3C/1.0 Gestion de projet - travail équipe/1.1 Imbrication projets - THP-3C.canvas",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/S01_02_Specifications_Fonctionnelles.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/S01_03_Architecture_Technique.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/S01_Vision_Strategie.md",
+    "THP-3C/1.1 Projets Callisto/Graph2print.com/1.3 Roadmap MoSCoW - Graph2print.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/1.3 Roadmap MoSCoW - Callistoarts.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/1.2 Backlog - callistoarts.md",
+    "THP-3C/1.1 Projets Callisto/Graph2print.com/1.2 Backlog - Graph2print.md",
+    "THP-3C/1.1 Projets Callisto/Graph2print.com/Graph2print.md",
+    "THP-3C/0.2 THP-3C.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/Callisto.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/S01_Refonte de CallistoArts.com.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/S01_Portfolio Callisto.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/S01_05_Roadmap.md",
+    "THP-3C/1.0 Gestion de projet - travail équipe",
+    "THP-3C/0.1 Bienvenue.md",
+    "THP-3C/1.3 Projets Clémentine",
+    "THP-3C/1.2 Projets Chloé",
+    "README.md",
+    "THP-3C/1.1 Projets Callisto",
+    "THP-3C/0.0 README.md",
+    "THP-3C/0.0 outils - méthodologie/SCRUM.md",
+    "THP-3C/1.2 Projets Chloé/portfolio_chloe/Chloé Delagneau.md",
+    "THP-3C/0.0 outils - méthodologie",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/CV.md",
+    "THP-3C/1.1 Projets Callisto/callistoarts.com/Pitch.md",
+    "test.md"
+  ]
+}

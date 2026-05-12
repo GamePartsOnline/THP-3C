@@ -1,3 +1,4 @@
+[[1.1 Impact map - callistoarts.canvas]]  [[1.2 Backlog - callistoarts]]
 # Présentation rapide : 
 *Ce qui est utile pour travailler ensemble*
 
@@ -58,6 +59,6 @@ Cependant, la routine d’un travail classique peut se révéler étouffante pou
 # Idées de projet :
 
 [[S01_Portfolio Callisto]] => Présentation des savoir-faire
-[[Graph2print]] => Site d'une agence de communication print
+[[documentations/sites/Graph2print]] => Site d'une agence de communication print
 [[Site de GPO SARL]] => Refonte complément d'un site existant
 [[Site de gestion d'events]] => gestion d'events avec plan3D pour réservation des exposants
